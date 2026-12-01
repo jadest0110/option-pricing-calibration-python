@@ -55,9 +55,9 @@ python empirical_calibration.py --input data/AAPL.O.xlsx
 
 The first script is self-contained and generates the tree, delta and convergence results. The second requires an authorized copy of the workbook (see [data instructions](data/README.md)); it computes the natural-log volatility diagnostic, normality tests, workbook-baseline prices and implied volatilities. Both workflows have been executed successfully. The original workbook was not modified. Figure 2 adds a separate sensitivity calculation using the same `bs_call_put` function with the recomputed natural-log volatility instead of the `BS` worksheet's volatility; the published script retains its original baseline. Dependencies are not version-locked.
 
-## Contributions and Acknowledgments
+## My contributions
 
-My main contributions to this project include mathematical derivation, Python implementation, numerical experiments, and interpretation of pricing results. The project was developed with teammates as part of an undergraduate quantitative finance course. AI tools assisted with code development, debugging, documentation, and subsequent numerical verification.
+My work on this project focused on the mathematical derivation, Python implementation, numerical experiments, and interpretation of pricing results.
 
 ## References
 
